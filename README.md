@@ -1,6 +1,6 @@
 # Web Development Career Guide  
 
-##  Overview ,  [View project](https://web-tracks.vercel.app)
+##  Overview 
 
 This project is a simple educational web application designed to guide beginners in understanding different Web Development career paths.
 
@@ -13,6 +13,9 @@ It provides clear and structured information about:
 The goal is to help users choose the right path based on their interests.
 
 <img width="1376" height="768" alt="3-web development (2)" src="https://github.com/user-attachments/assets/e4a6d6b8-0b9e-425f-91eb-3d43d8e7ecc9" />
+
+## [View project](https://web-tracks.vercel.app)
+
 ---
 
 ##  Features
