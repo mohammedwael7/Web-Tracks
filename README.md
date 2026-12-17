@@ -16,8 +16,6 @@ The goal is to help users choose the right path based on their interests.
 
 ## [View project](https://web-tracks.vercel.app)
 
----
-
 ##  Features
 
 * Clean and modern UI design
